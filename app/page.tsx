@@ -43,8 +43,8 @@ export default function Home() {
           >
             <Image
               className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
+              src="/5gsmile_logo.png"
+              alt="5gsmile logo"
               width={16}
               height={16}
             />
